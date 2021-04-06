@@ -1,3 +1,3 @@
-# Home
-## Tools
-### Color
+* Home
+** Tools
+*** Color
