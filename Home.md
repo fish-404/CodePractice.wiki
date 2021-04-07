@@ -1,11 +1,1 @@
-This is not the wiki for the repository. 
-I will add some useful link in this wiki in the furture.
-
-***
-
-# Contents
-
-## Tools
-
-* [Colors](https://github.com/fish-404/CodePractice/wiki/Colors)
-* [Regex](https://github.com/fish-404/CodePractice/wiki/Regex)
+Welcome to visit my [Useful Collection (some useful links)](https://www.notion.so/Useful-Collection-15ad5bb0badf405bb4ba77e0c99651ef) in Notion.
