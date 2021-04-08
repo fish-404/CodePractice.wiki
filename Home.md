@@ -1,1 +1,1 @@
-Welcome to visit my [Useful Collection (some useful links)](https://www.notion.so/Useful-Collection-15ad5bb0badf405bb4ba77e0c99651ef) in Notion.
+Welcome to visit my [Useful Collection](https://www.notion.so/073d153c95d54a4ca1abb7c201057758?v=300119635d1644d9b77eb1438aee839e) in Notion.
